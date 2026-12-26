@@ -16,6 +16,13 @@ I compared 100,000 synthetic viewing sessions across 20 matches, checked 1,200 m
 
 [**Open the interactive dashboard**](https://vishwajeetsingh33.github.io/pulse-esports-analytics/) · [Read the findings](https://github.com/VishwajeetSingh33/pulse-esports-analytics/blob/main/SUMMARY.md) · [Inspect the SQL](https://github.com/VishwajeetSingh33/pulse-esports-analytics/blob/main/sql/analysis.sql) · [Review the assistant tests](https://github.com/VishwajeetSingh33/pulse-esports-analytics/blob/main/tests/verified.json)
 
+## Customer experience and order quality
+
+| Case study | Measured result | Explore |
+| --- | --- | --- |
+| [Resolve](https://github.com/VishwajeetSingh33/resolve-cx) · Payment support | Analyzed 10,000 synthetic cases and classified 97 of 100 held-out BANKING77 questions correctly across six intents. | [Dashboard](https://vishwajeetsingh33.github.io/resolve-cx/) · [Weekly report](https://github.com/VishwajeetSingh33/resolve-cx/blob/main/reports/latest.md) |
+| [Order Audit](https://github.com/VishwajeetSingh33/order-audit) · Business requirements and QA | Mapped 15 stories to 30 tests and 15 SQL controls. Detected all 300 seeded faults across 5,000 synthetic orders. | [Dashboard](https://vishwajeetsingh33.github.io/order-audit/) · [Requirements](https://github.com/VishwajeetSingh33/order-audit/blob/main/BRD.md) |
+
 ## More projects
 
 | Project | Question explored | Tools |
